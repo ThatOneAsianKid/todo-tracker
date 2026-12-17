@@ -1,5 +1,7 @@
 # Task Tracker
 
+![Task Tracker app: task form with priority selector, All/Active/Done filter bar, and task list](docs/screenshot.png)
+
 A Notion-style to-do list built with Next.js (App Router), TypeScript, and SQLite — and, more interestingly, **built end-to-end by an orchestrated swarm of AI agents against a frozen written contract**, with zero merge conflicts and a passing verification gate.
 
 The app itself is a small full-stack CRUD project. The reason to read this repo is the engineering process: a project-manager persona wrote [`SPEC.md`](SPEC.md) (features, file ownership, exact API contract), two builder agents implemented backend and frontend **in parallel in isolated git worktrees** against that frozen contract, a code reviewer audited the merge, and a verification gate ran install → typecheck → build → 11/11 integration smoke checks. Every claim below is reproducible from the commit graph and `npm test`.
